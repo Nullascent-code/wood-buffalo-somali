@@ -1,38 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wood Buffalo Somali Community</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background: #f0f7ff; }
+
+        /* Navigation */
+        nav { background: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); z-index: 1000; }
+        .logo { font-weight: bold; color: #4169E1; font-size: 1.4rem; }
+        nav a { text-decoration: none; color: #444; margin-left: 20px; font-weight: 600; }
+
+        /* Hero Section with Official Flag */
+        .hero { 
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('https://web.mfa.gov.so/wp-content/uploads/2023/10/Flag-of-Somalia.svg.png');
+            background-size: cover; background-position: center;
+            color: white; padding: 120px 5%; text-align: center;
+        }
+        .hero h1 { font-size: 3.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+
+        /* About Section */
+        .about-section { background: white; padding: 60px 5%; margin: 20px 0; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .container { max-width: 1000px; margin: auto; }
+        
+        .btn { display: inline-block; background: #4169E1; color: white; padding: 12px 30px; border-radius: 5px; text-decoration: none; font-weight: bold; margin-top: 20px; }
+
+        footer { background: #002d62; color: white; text-align: center; padding: 40px; margin-top: 40px; }
+    </style>
+</head>
 <body>
 
-<header style="background: #4169E1;"> <h1>Wood Buffalo Somali Community</h1>
-</header>
+    <nav>
+        <div class="logo">WBSC</div>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About Us</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact</a>
-</nav>
+    <header class="hero" id="home">
+        <h1>Wood Buffalo Somali Community</h1>
+        <p style="font-size: 1.2rem; margin-top: 10px;">Stronger Together in the North</p>
+    </header>
 
-<section class="hero" id="home" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://upload.wikimedia.org/wikipedia/commons/a/a0/Flag_of_Somalia.svg'); background-size: cover; color: white; padding: 100px 20px;">
-    <h2>Guri Fog, Gacal dhow</h2>
-    <p>Connecting and supporting the Somali community in Fort McMurray & Wood Buffalo.</p>
-    <br>
-    <a href="#contact" class="btn">Join Our Community</a>
-</section>
-
-<div class="container" id="gallery">
-    <h2>Our Culture & Community</h2>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
-        <img src="https://images.unsplash.com/photo-1523810192022-5a0fb9aa7bc8?auto=format&fit=crop&w=300" alt="Community Gathering" style="width: 30%; border-radius: 8px;">
-        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=300" alt="Culture" style="width: 30%; border-radius: 8px;">
-        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=300" alt="People" style="width: 30%; border-radius: 8px;">
+    <div class="container">
+        <section class="about-section" id="about">
+            <h2 style="color: #4169E1; margin-bottom: 20px;">About Our Community</h2>
+            <p>The Somali community in Fort McMurray is a vibrant and essential part of the Wood Buffalo region. From our cultural celebrations to our contributions in the local workforce, we are dedicated to building a prosperous future while honoring our roots.</p>
+            <p style="margin-top: 15px;">We provide a space for Somalis in the region to connect, share resources, and support one another in navigating life in Northern Alberta. Whether you are looking for community events or support for newcomers, we are here for you.</p>
+            <a href="https://www.tiktok.com/discover/somalia-community-fort-mcmurray" target="_blank" class="btn">Watch Our Community on TikTok</a>
+        </section>
     </div>
-</div>
 
-<div class="container" id="about">
-    <h2>About Us</h2>
-    <p>We are a dedicated group focused on fostering cultural heritage, providing support, and building strong bridges within the Wood Buffalo area.</p>
-</div>
-
-<footer>
-    <p>&copy; 2026 Wood Buffalo Somali Community | Managed by Nullascent-code</p>
-</footer>
+    <footer id="contact">
+        <h3>Wood Buffalo Somali Community</h3>
+        <p>Fort McMurray, Alberta, Canada</p>
+        <p style="margin-top: 20px; font-size: 0.8rem; opacity: 0.6;">&copy; 2026 | Built by Nullascent-code</p>
+    </footer>
 
 </body>
+</html>
